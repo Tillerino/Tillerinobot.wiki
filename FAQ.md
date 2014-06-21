@@ -10,6 +10,14 @@ See if [this](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_th
 
 The recommendations are based on statistics, so top players and players who play with "exotic" mods should not expect anything good. It is hard to say exactly when the recommendations will become meaningless, but there has been good feedback from players as high as top 1k. I'm working on improving those types of recommendations.
 
+**Wait. The bot is PLAYING?!?**
+
+Robot Tillerino and human Tillerino share the account.
+
+**So if you play on the account don't you get spammed to death?**
+
+No dying has occurred so far. During "rush hour", there can be a lot of messages, but there is a setting in the osu! client, which prevents notifications from popping up while I'm playing, so it doesn't really bother me.
+
 **The bot is offline. What do?**
 
 Check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
@@ -25,11 +33,3 @@ Not at this time. Please note that while the recommendations are computed in par
 **How are the recommendations made? Open source or GTFO!**
 
 The recommendations are not made from scratch when a user queries the bot. They require significant preparation ahead of time and are part of a large number of smaller experiments that I have done over the past months. At this point there is no clean way to publish something that would cover the entirety of the recommendations system.
-
-**Wait. The bot is PLAYING?!?**
-
-Robot Tillerino and human Tillerino share the account.
-
-**So if you play on the account don't you get spammed to death?**
-
-No dying has occurred so far. During "rush hour", there can be a lot of messages, but there is a setting in the osu! client, which prevents notifications from popping up while I'm playing, so it doesn't really bother me.
