@@ -1,0 +1,23 @@
+**My recommendations are too hard/easy**
+
+Try `!recommend beta`. `!recommend` doesn't consider difficulty at all. As soon as I have balanced the difficulty of `!recommend beta`, the algorithms will probably change places.
+
+**I was promised some pp. Where are they?**
+
+See if [this](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) answers your question!
+
+**The bot is offline. What do?**
+
+Check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
+
+**The bot doesn't answer. What do?**
+
+As a protection against flooding the osu! server with messages after congestion caused by a bad connection, the bot may at times ignore requests for a short while if it suspects that its connection to the server is bad. This can go on up to a few minutes. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
+
+**Is there some sort of query limit?**
+
+Not at this time. Please note that while the recommendations are computed in parallel, the responses are _not_ sent in parallel. Responses are sent on a FIFO basis. As a measure against congestion, all input from a user is disregarded while a previous request from the same user is being answered.
+
+**How are the recommendations made? Open source or GTFO!**
+
+The recommendations are not made from scratch when a user queries the bot. They require significant preparation ahead of time and are part of a large number of smaller experiments that I have done over the past months. At this point there is no clean way to publish something that would cover the entirety of the recommendations system.
