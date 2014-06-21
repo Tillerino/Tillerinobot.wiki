@@ -13,3 +13,5 @@ It accepts the following commands:
 * `/np`: displays (if available) information about the beatmap that you're listening to (as in the picture below)
 
 ![Getting specific map information](http://i.imgur.com/C8wsVrA.png)
+
+`r` instead of `recommend` will work.
