@@ -6,6 +6,10 @@ Try `!recommend beta`. `!recommend` doesn't consider difficulty at all. As soon 
 
 See if [this](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) answers your question!
 
+**Are the recommendations for everybody?**
+
+The recommendations are based on statistics, so top players and players who play with "exotic" mods should not expect anything good. It is hard to say exactly when the recommendations will become meaningless, but there has been good feedback from players as high as top 1k. I'm working on improving those types of recommendations.
+
 **The bot is offline. What do?**
 
 Check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
