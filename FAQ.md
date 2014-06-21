@@ -21,3 +21,11 @@ Not at this time. Please note that while the recommendations are computed in par
 **How are the recommendations made? Open source or GTFO!**
 
 The recommendations are not made from scratch when a user queries the bot. They require significant preparation ahead of time and are part of a large number of smaller experiments that I have done over the past months. At this point there is no clean way to publish something that would cover the entirety of the recommendations system.
+
+**Wait. The bot is PLAYING?!?**
+
+Robot Tillerino and human Tillerino share the account.
+
+**So if you play on the account don't you get spammed to death?**
+
+No dying has occurred so far. During "rush hour", there can be a lot of messages, but there is a setting in the osu! client, which prevents notifications from popping up while I'm playing, so it doesn't really bother me.
