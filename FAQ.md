@@ -8,7 +8,7 @@ See if [this](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_th
 
 **Hold on. Isn't this what osu! Trainer does?**
 
-osu! Trainer will display scores from players near your rank. Tillerinobot will give recommendations based on your top10 plays. This means that the recommendations will fit your play style. Apart from that you don't need any external software or api key to use Tillerinobot.
+osu! Trainer will display scores from players near your rank. Tillerinobot will give recommendations based on your top10 plays. This means that the recommendations will fit your play style. Apart from that you don't need any external software or api key to use Tillerinobot. It's right there in your client.
 
 **What do you mean 'some mods'? Can you be a little more specific?**
 
