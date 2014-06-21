@@ -6,7 +6,7 @@ Try `!recommend beta`. `!recommend` doesn't consider difficulty at all. As soon 
 
 See if [this](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) answers your question!
 
-**What do you mean 'some mods'? Can't you be a little more specific.**
+**What do you mean 'some mods'? Can you be a little more specific?**
 
 The bot will probably be more specific in the future. For now, I trust that you can make the map hard enough through your own choice of mods. If you don't feel like it, skip it! If you're okay with old-style recommendations, you can use `!recommend nomod` to exclude mods. This will not work with the beta version.
 
