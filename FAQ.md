@@ -18,6 +18,10 @@ The bot will probably be more specific in the future. For now, I trust that you 
 
 The recommendations are based on statistics, so top players and players who play with "exotic" mods should not expect anything good. It is hard to say exactly when the recommendations will become meaningless, but there has been good feedback from players as high as top 1k. I'm working on improving those types of recommendations.
 
+**Does this work for other game modes than standard?**
+
+No. Although the method should translate just fine, there would be a substantial amount of data to be gathered and processed. Since there are comparatively few players for in the other modes and I don't play it at all, I won't be supporting modes other than standard in the near future.
+
 **Wait. The bot is PLAYING?!?**
 
 Robot Tillerino and human Tillerino share the account.
