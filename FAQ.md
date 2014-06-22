@@ -20,7 +20,7 @@ The recommendations are based on statistics, so top players and players who play
 
 **Does this work for other game modes than standard?**
 
-No. Although the method should translate just fine, there would be a substantial amount of data to be gathered and processed. Since there are comparatively few players for in the other modes and I don't play it at all, I won't be supporting modes other than standard in the near future.
+No. Although the method should translate just fine, there would be a substantial amount of data to be gathered and processed. Since there are comparatively few players for the other modes and I don't play any of them, I won't be supporting modes other than standard in the near future.
 
 **Wait. The bot is PLAYING?!?**
 
