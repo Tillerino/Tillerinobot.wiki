@@ -6,9 +6,9 @@ It accepts the following commands:
 
 * `!help`: display a link to this page.
 * `!faq`: display a link to the faq page in this wiki.
-* `!recommend`: gets a recommendation (as in the picture above)
-* `!recommend nomod`: gets a recommendation excluding mods
-* `!recommend beta`: gets a recommendation based on a second-generation recommendation system.
+* `!recommend`: gets a recommendation (as in the picture above).
+* `!recommend relax`: gets a recommendation using an older version of the system.
+* `!recommend relax nomod`: gets a recommendation using an older version of the system excluding mods.
 * `!complain`: The last recommendation will be logged as a bad one. This information may used to improve future recommendations. You can give a reason if you want to by typing `!complain some reason`.
 * `/np`: displays (if available) information about the beatmap that you're listening to (as in the picture below)
 
