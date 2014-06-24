@@ -1,6 +1,6 @@
-**My recommendations are too hard/easy**
+**My recommendations are too hard!**
 
-Try `!recommend beta`. `!recommend` doesn't consider difficulty at all. As soon as I have balanced the difficulty of `!recommend beta`, the algorithms will probably change places.
+Try `!recommend relax`. This will use an older version of the system, which has a broader difficulty spectrum.
 
 **I was promised some pp. Where are they?**
 
