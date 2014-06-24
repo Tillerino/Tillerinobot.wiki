@@ -12,7 +12,7 @@ osu! Trainer will display scores from players near your rank. Tillerinobot will 
 
 **What do you mean 'some mods'? Can you be a little more specific?**
 
-The bot will probably be more specific in the future. For now, I trust that you can make the map hard enough through your own choice of mods. If you don't feel like it, skip it! If you're okay with old-style recommendations, you can use `!recommend nomod` to exclude mods. This will not work with the beta version.
+The bot will probably be more specific in the future. For now, I trust that you can make the map hard enough through your own choice of mods. If you don't feel like it, skip it! If you're okay with old-style recommendations, you can use `!recommend relax nomod` to exclude mods. This will not work with the beta version.
 
 **Can I specify AR or BPM?**
 
