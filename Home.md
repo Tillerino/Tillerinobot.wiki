@@ -22,6 +22,8 @@ It accepts the following commands:
 
 Donations are very welcome. The bot runs on a dedicated server, which is not expensive, but I'd hate to actually lose money with this.
 
-**If you choose to donate, remember to write your osu! name somewhere into the message box (you might have to open it first). We'll come up with a perk for donators.**
+**If you choose to donate, remember to write your osu! name somewhere into the message box (you might have to open it first), so you get to enjoy some sweet perks.**
+
+For more information head over to the [[donate|donate]] page.
 
 [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7V2LJTVPCMKWC)
