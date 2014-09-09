@@ -42,9 +42,13 @@ No dying has occurred so far. During "rush hour", there can be a lot of messages
 
 Check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
 
-**The bot doesn't answer. What do?**
+**The bot doesn't answer / is going offline and online a lot. What do?**
 
-As a protection against flooding the osu! server with messages after congestion caused by a bad connection, the bot may at times ignore requests for a short while if it suspects that its connection to the server is bad. This can go on up to a few minutes. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
+As a protection against flooding the osu! server with messages after congestion caused by a bad connection (which can trigger the spam filter), the bot may at times ignore requests for a short while and then reconnect. In the following picture you can see the osu servers having some issues, which Tillerinobot detects very quickly and disconnects for a short while to protect itself.
+
+![The osu servers are in trouble, Tillerinobot disconnects early](http://i.imgur.com/aG5tlSe.png)
+
+The cause of these issues can be brief disruptions of a variety of services and should not be cause for concern. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
 
 **Is there some sort of query limit?**
 
