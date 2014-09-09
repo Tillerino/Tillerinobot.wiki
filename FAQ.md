@@ -48,7 +48,7 @@ As a protection against flooding the osu! server with messages after congestion 
 
 ![The osu servers are in trouble, Tillerinobot disconnects early](http://i.imgur.com/aG5tlSe.png)
 
-The cause of these issues can be brief disruptions of a variety of services and should not be cause for concern. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
+The cause of these issues can be brief disruptions of a variety of services and should not be cause for concern, although lately they've been caused mostly by DDoS attacks. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
 
 **Is there some sort of query limit?**
 
