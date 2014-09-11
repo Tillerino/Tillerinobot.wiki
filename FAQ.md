@@ -12,6 +12,8 @@ pp are determined from your accuracy (acc), longest combo and number of missed n
 
 I wrote [something about acc vs. FC](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) a while back.
 
+![pp for accuracy vs. longest combo](http://i.imgur.com/x10UiCF.png)
+
 **Hold on. Isn't this what osu! Trainer does?**
 
 osu! Trainer will display scores from players near your rank. Tillerinobot will give recommendations based on your top10 plays. This means that the recommendations will fit your play style. Apart from that you don't need any external software or api key to use Tillerinobot. It's right there in your client.
