@@ -10,7 +10,7 @@ The recommendations are based on statistics of who-played-what and disregard alm
 
 pp are determined from your accuracy (acc), longest combo and number of missed notes. The individual contributions differ from beatmap to beatmap. There is a large penalty for misses and combo breaks, so in general players try to get a full combo (FC), i.e. no misses. This is why all displayed pp values assume a FC and focus on acc.
 
-I wrote [something about acc vs. FC](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) a while back.
+I wrote [something about acc vs. combo](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) a while back.
 
 ![pp for accuracy vs. longest combo](http://i.imgur.com/x10UiCF.png)
 
