@@ -6,18 +6,13 @@ It accepts the following commands:
 
 * `!help`: display a link to this page.
 * `!faq`: display a link to the [[FAQ]] page.
-* `!recommend`: gets a recommendation (as in the picture above).
-* `!recommend nomod`: gets a recommendation excluding mods.
-* `!recommend relax`: gets a recommendation using an older version of the system.
-* `!recommend relax nomod`: gets a recommendation using an older version of the system excluding mods.
+* `!recommend`: gets a recommendation (as in the picture above). There are plenty of options available, see [[Recommendations]].
 * `!complain`: The last recommendation will be logged as a bad one. This information may used to improve future recommendations. You can give a reason if you want to by typing `!complain some reason`.
 * `/np`: displays (if available) information about the beatmap that you're listening to (as in the picture below). If you're playing the map or watching someone playing the map, the selected mods will be taken into consideration if possible.
 * `!with [mods]`: displays information about the last beatmap (either from a recommendation or /np) with the given mods. Mods need to be given as two character aliases as displayed in score lists. They can be combined by simple concatenation. Examples: `!with DT` or `!with HDHR`
 * `!acc [accuracy]`: repeats the last song info with with given accuracy. Example: `!acc 93.5`
 
 ![Getting specific map information](http://i.imgur.com/C8wsVrA.png)
-
-`r` instead of `recommend` will work.
 
 ## Donate
 
