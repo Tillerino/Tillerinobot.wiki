@@ -1,0 +1,31 @@
+## Syntax
+
+`!recommend|r [relax|beta|gamma] [nomod|dt|hr]`
+
+There are three generations of recommendation engines: alpha, beta and gamma.
+
+* `!recommend relax` uses the alpha engine.
+* `!recommend beta` uses the beta engine.
+* `!recommend gamma` uses the gamma engine.
+* all engines support a `nomod` flag to get recommendations without mods.
+
+* `!recommend` uses the beta engine if you are below (worse than) rank 100k and uses the gamma engine if you are above (better than) rank 100k.
+
+* `!r` can be used instead of `!recommend`.
+
+## alpha and beta
+
+The alpha engine is very wishy-washy, handles mods terribly and will probably go away soon. The beta engine is more difficulty-aware and gets decent results although mods aren't handled very well.
+
+## gamma
+
+Gamma handles mods explicitly and even supports hints. At this moment, the recommendations will include the hinted mods, but may include others, for example `!recommend gamma hr` will often be a HDHR recommendation.
+
+* the `dt` flag hints the DoubleTime mod.
+* the `hr` flag hints the HardRock mod.
+
+## examples
+
+* `!r dt` will be the bread and butter command for most players above rank 25k. You'll get a DoubleTime recommendation, which might include other mods.
+
+* `!r relax nomod` gets an alpha-style recommendation without mods.
