@@ -13,7 +13,7 @@ It accepts the following commands:
 * `!with [mods]`: displays information about the last beatmap (either from a recommendation or /np) with the given mods. Mods need to be given as two character aliases as displayed in score lists. They can be combined by simple concatenation. Examples: `!with DT` or `!with HDHR`
 * `!acc [accuracy]`: repeats the last song info with with given accuracy. Example: `!acc 93.5`
 
-![Getting specific map information](http://i.imgur.com/C8wsVrA.png)
+![Getting specific map information](https://cdn.mediacru.sh/0Ck_HcspDprD.png)
 
 ## Donate
 
