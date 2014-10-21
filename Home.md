@@ -1,6 +1,6 @@
 Tillerinobot is an IRC frontend to get beatmap recommendations based on a player's top10 plays. It runs on osu!'s own IRC server and can be queried from within the osu! client.
 
-![Querying the bot](http://i.imgur.com/zSUIB0a.png)
+![Querying the bot](https://cdn.mediacru.sh/qBs2f4ZtEXeq.png)
 
 It accepts the following commands:
 
