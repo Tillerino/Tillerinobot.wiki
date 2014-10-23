@@ -1,3 +1,7 @@
+# Video
+
+I put a video on [YouTube](https://www.youtube.com/watch?v=19fX7gjnbTE) that shows everything from getting eclipse to starting the local console interface.
+
 # Building Tillerinobot
 
 Get [osuApiConnector](https://github.com/Tillerino/osuApiConnector) as well. Both are pure maven projects.
