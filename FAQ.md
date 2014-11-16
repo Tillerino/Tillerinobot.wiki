@@ -22,6 +22,10 @@ osu! Trainer will display scores from players near your rank. Tillerinobot will 
 
 The bot will probably be more specific in the future. For now, I trust that you can make the map hard enough through your own choice of mods. If you don't feel like it, skip it! You can use `!recommend [relax] nomod` to exclude mods.
 
+**Mutual me pls?**
+
+Although I'd be happy to help make your friend list pretty and pink, I do need to keep my friend list usable, so I'll have to decline. Sorry.
+
 **Can I specify AR or BPM?**
 
 No and I'm not planning on changing that. See if you can go with the flow!
