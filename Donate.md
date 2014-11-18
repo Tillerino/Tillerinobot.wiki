@@ -8,7 +8,7 @@ There are some perks for donators.
 
 ###Greeting
 
-As soon as you come online, you are greeted by the bot. This will cause a warm sensation in your stomach and also you don't have to open a chat window to the bot. The greeting depends on how long you've been away.
+As soon as you come online, you are greeted by the bot. This will cause a warm sensation in your stomach and also you don't have to open a chat window to the bot. The greeting depends on how long you've been away. You can switch it off with `!set welcome off`
 
 More perks are being worked on (also see [this thread on /r/osugame](http://www.reddit.com/r/osugame/comments/2ekbtn/tillerinobot_moved_to_dedicated_server_accepting/)). A couple of tiny perks won't be documented.
 
