@@ -24,8 +24,17 @@ Gamma handles mods explicitly and even supports hints. At this moment, the recom
 * the `dt` flag hints the DoubleTime mod.
 * the `hr` flag hints the HardRock mod.
 
+## filters
+
+Filters only work for donators. Multiple filters can be combined. Append them to your `!recommend` command. The following filters are available:
+
+* `AR` filters approach rate: `AR>=x`, `AR=x` or `AR<=x` are available.
+* `BPM` filters beats per minute: `BPM>=x`, `BPM=x` or `BPM<=x` are available.
+
 ## examples
 
 * `!r dt` will be the bread and butter command for most players above rank 25k. You'll get a DoubleTime recommendation, which might include other mods.
 
 * `!r relax nomod` gets an alpha-style recommendation without mods.
+
+* `!recommend dt AR<=10 BPM<=220 BPM>=180` requests a double time recommendation with an approach rate of at most 10 and beats per minute between 180 and 220 (donators only).
