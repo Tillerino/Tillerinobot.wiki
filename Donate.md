@@ -1,6 +1,10 @@
 # Donations
 
-Tillerinobot had been running on human Tillerino's home PC for about three months when it was finally moved to a server in the US. This is more stable (no internet outages), easier to backup, has less delay and human Tillerino can shut down his PC at night and not be scared to break anything all the time. This server costs money. Not a lot, but It wouldn't be cool to have human Tillerino pay for it, right?
+Donations do not go to Tillerino, but are used to pay for hardware and other services required for Tillerinobot and ppaddict. Since there has been a lot of talk about these donations, the following should be cleared up:
+
+Although you are giving money to Tillerino (the person), he does not currently spend it on his personal life outside of this project. He might order a pizza while he's programming once in a while, but the money is not intended as any form _payment or reward_ for his work. Tillerino has a job.
+
+The above is not intended to convince you that the money is spent well, but to prevent donations for the wrong reason. Please don't donate as if you were supporting Tillerino (the person), but donate like you are supporting the project.
 
 ##Perks
 
