@@ -8,7 +8,9 @@ The recommendations are based on statistics of who-played-what and disregard alm
 
 **I was promised some pp. Where are they?**
 
-pp are determined from your accuracy (acc), longest combo and number of missed notes. The individual contributions differ from beatmap to beatmap. There is a large penalty for misses and combo breaks, so in general players try to get a full combo (FC), i.e. no misses. This is why all displayed pp values assume a FC and focus on acc.
+First of all, know that your pp-per-map are [weighed](http://osu.ppy.sh/wiki/Performance_Points#Weightage_system) to form your overall pp. This means that your overall gain in pp will usually be significantly smaller than the raw pp of the play.
+
+pp per play are determined from your accuracy (acc), longest combo and number of missed notes. The individual contributions differ from beatmap to beatmap. There is a large penalty for misses and combo breaks, so in general players try to get a full combo (FC), i.e. no misses. This is why all displayed pp values assume a FC and focus on acc.
 
 I wrote [something about acc vs. combo](http://www.reddit.com/r/osugame/comments/27tk2v/analysis_pp_and_the_effect_of_maximum_combo_and/) a while back.
 
@@ -28,7 +30,7 @@ Although I'd be happy to help make your friend list pretty and pink, I do need t
 
 **Can I specify AR or BPM?**
 
-No and I'm not planning on changing that. See if you can go with the flow!
+In general, no. If you are looking for maps whose meta data satisfy specific bounds, [ppaddict](http://ppaddict.tillerino.org) should be all you need. As a thank you for donators, there are filter perks, see [[Recommendations]].
 
 **Are the recommendations for everybody?**
 
