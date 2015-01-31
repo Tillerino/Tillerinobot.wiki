@@ -16,6 +16,10 @@ I wrote [something about acc vs. combo](http://www.reddit.com/r/osugame/comments
 
 ![pp for accuracy vs. longest combo](http://i.imgur.com/x10UiCF.png)
 
+**How accurate are the pp for accuracy numbers?**
+
+Usually, any inaccuracy should not be visible. There are a couple of things that go wrong from time to time and mess with the calculations. For example, sometimes impossible scores show up (not impossible as in superhuman, but impossible as in more 300s than objects in the map). If you something that is confirmed inaccurate (there is a show which has different pp than what the bot claims), please [[contact]] me.
+
 **Hold on. Isn't this what osu! Trainer does?**
 
 osu! Trainer will display scores from players near your rank. Tillerinobot will give recommendations based on your top10 plays. This means that the recommendations will fit your play style. Apart from that you don't need any external software or api key to use Tillerinobot. It's right there in your client.
@@ -50,7 +54,7 @@ No dying has occurred so far. During "rush hour", there can be a lot of messages
 
 **The bot is offline. What do?**
 
-Check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
+Check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, and the bot remains offline, please [[contact]] human Tillerino through every channel available to you!
 
 **The bot doesn't answer / is going offline and online a lot. What do?**
 
@@ -58,7 +62,7 @@ As a protection against flooding the osu! server with messages after congestion 
 
 ![The osu servers are in trouble, Tillerinobot disconnects early](http://i.imgur.com/aG5tlSe.png)
 
-The cause of these issues can be brief disruptions of a variety of services and should not be cause for concern, although lately they've been caused mostly by DDoS attacks. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please contact [@Tillerinobot](https://twitter.com/Tillerinobot) or [/u/Tillerino](http://www.reddit.com/user/Tillerino/).
+The cause of these issues can be brief disruptions of a variety of services and should not be cause for concern, although lately they've been caused mostly by DDoS attacks. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please [[contact]] human Tillerino.
 
 **Is there some sort of query limit?**
 
