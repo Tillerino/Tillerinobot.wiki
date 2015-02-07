@@ -4,6 +4,16 @@ You want to translate Tillerinobot? Awesome! Now, you might want to first take a
 
 Once you're 100% sure that your language isn't already (being) translated (or maybe even when you're not 100% sure, but that might result in your translation being ignored), you can start translating! There are two ways to translate, both assume that you already have an account on Github. What you should choose depends on your skills in IT, because the hard way requires you to do some command-line stuff.
 
+## Easy way
+
+1. Go here: <https://github.com/Tillerino/Tillerinobot/edit/master/tillerinobot/src/main/java/tillerino/tillerinobot/lang/Default.java>
+2. Edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`.
+3. Double-check that you translated everything correctly
+4. On the top, rename the file from `Default.java` to `YOURLANGUAGE.java`, like `Italiano.java` or `Espanol.java`. Please note that you should name it without any special characters to garauntee that it will work everywhere (aka: without any accents or whatnot).
+5. On the bottom, type "Translate YOURLANGUAGE.java"
+6. You don't have to put a description, but if you want to, go ahead!
+7. Click that big button called "Propose file change". You're done!
+
 ## Hard way
 
 You need to install [git](http://git-scm.com/). On windows, if you have [Chocolatey](https://chocolatey.org/) installed, you can do that easily by typing on Powershell/cmd `choco install git`. If you're on linux, even better! You just need to type on a new terminal `apt-get install git`. If you're on mac, I'm sorry but I have no idea on how to install git. Remember that on every operating system you can download from <http://git-scm.com/>'s download page, and if you can't manage to get it to work, remember that google is your friend!
@@ -22,7 +32,9 @@ Although, you can't paste stuff by doing `CTRL+V`.
 
 Once you've done that, wait for git to finish cloning the repo, and then go to the folder where it cloned it. Navigate through `tillerinobot/src/main/java/tillerino/tillerinobot/lang/` and then copy and paste Default.java. Rename the file you pasted as `YOURLANGUAGE.java`, like `Italiano.java` or `Espanol.java`. Please note that you should name it without any special characters to garauntee that it will work everywhere (aka: without any accents or whatnot).
 
-Open the renamed file with a text editor. I highly discourage on windows to use Notepad, because it might not show the file correctly (due to differences with newlines across the various operating systems). You can use Notepad++, Sublime Text, vim... every text editor should work. Now, in the text editor, edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`. Once you're done, go back to cmd/Powershell/whatever and go to the folder where the git repository is. If you haven't already configured git with your email and username, type:
+Open the renamed file with a text editor. I highly discourage on windows to use Notepad, because it might not show the file correctly (due to differences with newlines across the various operating systems). You can use Notepad++, Sublime Text, vim... every text editor should work. Now, in the text editor, edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`.
+
+Once you're done, go back to cmd/Powershell/whatever and go to the folder where the git repository is. If you haven't already configured git with your email and username, type:
 
 ```sh
 git config --global user.name "YOUR NAME"
