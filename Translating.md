@@ -7,7 +7,7 @@ Once you're 100% sure that your language isn't already (being) translated (or ma
 ## Easy way
 
 1. Go here: <https://github.com/Tillerino/Tillerinobot/edit/master/tillerinobot/src/main/java/tillerino/tillerinobot/lang/Default.java>
-2. Edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`.
+2. Edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`. The `optionalCommentOnLanguage` message is a special one. The bot sends it after you picked this language. Translating the English message makes no sense. Most translations use "YOUROSUNAME helped me learn YOURLANGUAGE" here.
 3. Double-check that you translated everything correctly
 4. On the top, rename the file from `Default.java` to `YOURLANGUAGE.java`, like `Italiano.java` or `Espanol.java`. Please note that you should name it without any special characters to garauntee that it will work everywhere (aka: without any accents or whatnot).
 5. On the bottom, type "Translate YOURLANGUAGE.java"
@@ -32,7 +32,7 @@ Although, you can't paste stuff by doing `CTRL+V`.
 
 Once you've done that, wait for git to finish cloning the repo, and then go to the folder where it cloned it. Navigate through `tillerinobot/src/main/java/tillerino/tillerinobot/lang/` and then copy and paste Default.java. Rename the file you pasted as `YOURLANGUAGE.java`, like `Italiano.java` or `Espanol.java`. Please note that you should name it without any special characters to garauntee that it will work everywhere (aka: without any accents or whatnot).
 
-Open the renamed file with a text editor. I highly discourage on windows to use Notepad, because it might not show the file correctly (due to differences with newlines across the various operating systems). You can use Notepad++, Sublime Text, vim... every text editor should work. Now, in the text editor, edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`.
+Open the renamed file with a text editor. I highly discourage on windows to use Notepad, because it might not show the file correctly (due to differences with newlines across the various operating systems). You can use Notepad++, Sublime Text, vim... every text editor should work. Now, in the text editor, edit everything which is between `"`. In code terms, these are `string`s, aka simple text. You should translate everything in the strings __EXCEPT FOR__ commands such as `!help` or `/np`. The `optionalCommentOnLanguage` message is a special one. The bot sends it after you picked this language. Translating the English message makes no sense. Most translations use "YOUROSUNAME helped me learn YOURLANGUAGE" here.
 
 Once you're done, go back to cmd/Powershell/whatever and go to the folder where the git repository is. If you haven't already configured git with your email and username, type:
 
