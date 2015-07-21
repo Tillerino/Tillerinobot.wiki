@@ -20,6 +20,10 @@ I wrote [something about acc vs. combo](http://www.reddit.com/r/osugame/comments
 
 Usually, any inaccuracy should not be visible. There are a couple of things that go wrong from time to time and mess with the calculations. For example, sometimes impossible scores show up (not impossible as in superhuman, but impossible as in more 300s than objects in the map). If you something that is confirmed inaccurate (there is a show which has different pp than what the bot claims), please [[contact]] me.
 
+**What does "future you" mean?**
+
+That is a byproduct of the statistical algorithm which produces the recommendations. The value is displayed to give you an idea of the accuracy you should be able to reach.
+
 **Hold on. Isn't this what osu! Trainer does?**
 
 osu! Trainer will display scores from players near your rank. Tillerinobot will give recommendations based on your top10 plays. This means that the recommendations will fit your play style. Apart from that you don't need any external software or api key to use Tillerinobot. It's right there in your client.
