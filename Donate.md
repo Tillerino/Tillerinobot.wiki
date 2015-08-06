@@ -1,5 +1,3 @@
-**NOT ACCEPTING DONATIONS AT THE MOMENT**
-
 # Donations
 
 Donations do not go to Tillerino, but are used to pay for hardware and other services required for Tillerinobot and ppaddict. Since there has been a lot of talk about these donations, the following should be cleared up:
@@ -21,3 +19,9 @@ As soon as you come online, you are greeted by the bot. This will cause a warm s
 You can filter recommendations by AR and BPM (see [[Recommendations]]).
 
 More perks are being worked on (also see [this thread on /r/osugame](http://www.reddit.com/r/osugame/comments/2ekbtn/tillerinobot_moved_to_dedicated_server_accepting/)). A couple of tiny perks won't be documented.
+
+##Donate
+
+**If you choose to donate, please remember to put your name into the box "your osu! name", so the donation can be linked to your account. It looks like you have to open the box first. The link for that is bold back while the page loads, so keep your eyes open!**
+
+[![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7V2LJTVPCMKWC)
