@@ -20,6 +20,10 @@ You can filter recommendations by AR and BPM (see [[Recommendations]]).
 
 More perks are being worked on (also see [this thread on /r/osugame](http://www.reddit.com/r/osugame/comments/2ekbtn/tillerinobot_moved_to_dedicated_server_accepting/)). A couple of tiny perks won't be documented.
 
+###Last play
+
+To really rub it in, you can use the command `!now` to check out your last play. It's basically a shortcut for `/np`, `!with [mods]`, `!acc [acc]`. ![!now command](http://i.imgur.com/FYbTbsU.png)
+
 ##Donate
 
 **If you choose to donate, please remember to put your name into the box "your osu! name", so the donation can be linked to your account. It looks like you have to open the box first. The link for that is bold back while the page loads, so keep your eyes open!**
