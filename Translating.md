@@ -12,7 +12,9 @@ Once you're 100% sure that your language isn't already (being) translated (or ma
 4. On the top, rename the file from `Default.java` to `YOURLANGUAGE.java`, like `Italiano.java` or `Espanol.java`. Please note that you should name it without any special characters to garauntee that it will work everywhere (aka: without any accents or whatnot).
 5. On the bottom, type "Translate YOURLANGUAGE.java"
 6. You don't have to put a description, but if you want to, go ahead!
-7. Click that big button called "Propose file change". You're done!
+7. Click that big button called "Propose file change". You're almost done!
+8. Note that on the resulting pull request page Travis CI will complain and spit out errors. Don't worry about it. That is to be expected. The easy way is designed to make it easy for you to translate, not to make a perfect pull request. We'll handle it from here!
+9. The very last thing to do is to leave a comment on the pull request with the name of your language translated in your language.
 
 ## Hard way
 
@@ -20,7 +22,7 @@ You need to install [git](http://git-scm.com/). On windows, if you have [Chocola
 
 Now that you have git installed, fork the repository. On <https://github.com/Tillerino/Tillerinobot>, there should be a nice link on the top other than the "Watch" and "Star" ones, which says "Fork". Click it, and Github will do some magic and fork that repository for you. Now, on the page you are redirected to, you will see a nice form with a link, like this one:
 
-![HTTPS clone URL](https://a.pomf.se/pncrtm.png)
+![HTTPS clone URL](http://a.pomf.se/pncrtm.png)
 
 Click on the button which says "Copy to clipboard" when you hover it. Go to your Terminal/cmd/Powershell/whatever you use. Go to the folder which you wish to clone the repository (on almost everything it is `cd /path/to/folder/`) and then type `git clone [that link]`. On a Terminal, you should be able to paste stuff by:
 
@@ -51,4 +53,4 @@ git commit -m "Translate YOURLANGUAGE"
 git push origin master
 ```
 
-this will do all the magic and once you go on your forked repo on github (and change the branch to patch-1 [here](https://a.pomf.se/gejoqc.png)), you will see the changes. What's next? There should be a few nice buttons. The one that interests us is ![this one](https://a.pomf.se/vamrca.png). Click it, and then on the top you should have something like [this](https://a.pomf.se/finddr.png) (pay attention to the patch-1 branch!). Click the big large button with "Create a pull request", type a title and a description, send the pull request and then you're done! Hoorray!
+this will do all the magic and once you go on your forked repo on github (and change the branch to patch-1 [here](http://a.pomf.se/gejoqc.png)), you will see the changes. What's next? There should be a few nice buttons. The one that interests us is ![this one](http://a.pomf.se/vamrca.png). Click it, and then on the top you should have something like [this](http://a.pomf.se/finddr.png) (pay attention to the patch-1 branch!). Click the big large button with "Create a pull request", type a title and a description, send the pull request and then you're done! Hoorray!
