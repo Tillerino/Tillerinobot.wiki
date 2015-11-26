@@ -52,7 +52,7 @@ git branch patch-1
 git checkout patch-1
 git add .
 git commit -m "Translate YOURLANGUAGE"
-git push origin master
+git push origin patch-1
 ```
 
 this will do all the magic and once you go on your forked repo on github (and change the branch to patch-1 [here](http://a.pomf.se/gejoqc.png)), you will see the changes. What's next? There should be a few nice buttons. The one that interests us is ![this one](http://a.pomf.se/vamrca.png). Click it, and then on the top you should have something like [this](http://a.pomf.se/finddr.png) (pay attention to the patch-1 branch!). Click the big large button with "Create a pull request", type a title and a description, send the pull request and then you're done! Hoorray!
