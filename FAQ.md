@@ -8,7 +8,7 @@ The recommendations are based on statistics of who-played-what and disregard alm
 
 **I was promised some pp. Where are they?**
 
-First of all, know that your pp-per-map are [weighed](http://osu.ppy.sh/wiki/Performance_Points#Weightage_system) to form your overall pp. This means that your overall gain in pp will usually be significantly smaller than the raw pp of the play.
+First of all, know that your pp-per-map are [weighted](http://osu.ppy.sh/wiki/Performance_Points#Weightage_system) to form your overall pp. This means that your overall gain in pp will usually be significantly smaller than the raw pp of the play.
 
 pp per play are determined from your accuracy (acc), longest combo and number of missed notes. The individual contributions differ from beatmap to beatmap. There is a large penalty for misses and combo breaks, so in general players try to get a full combo (FC), i.e. no misses. This is why all displayed pp values assume a FC and focus on acc.
 
