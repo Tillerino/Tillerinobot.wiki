@@ -70,7 +70,7 @@ The cause of these issues can be brief disruptions of a variety of services and 
 
 **Is there some sort of query limit?**
 
-Not at this time. Please note that while the recommendations are computed in parallel, the responses are _not_ sent in parallel. Responses are sent on a FIFO basis. As a measure against congestion, all input from a user is disregarded while a previous request from the same user is being answered.
+Not at this time. Please note that while the recommendations are computed in parallel, the responses are _not_ sent in parallel. Responses are sent on a [FIFO](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) basis. As a measure against congestion, all input from a user is disregarded while a previous request from the same user is being answered.
 
 **How are the recommendations made? Open source or GTFO!**
 
