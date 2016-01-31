@@ -1,5 +1,12 @@
 Here is a list of the languages in which Tillerinobot has been translated.
 
+| Status     | Description
+|------------|------------
+| complete   | Everything is translated
+| incomplete | Some bits are not translated because they got added after the translation was done. Feel free to translate those bits!
+| abandoned  | Someone started a translation, but never finished it...
+| WIP        | work in progress
+
 | Language          | Enable | Made by                                      | Status
 |-------------------|--------|----------------------------------------------|-----
 | English / Default | !set lang Default | Tillerino | Well, its the default, what do you think? :grinning:
@@ -27,14 +34,6 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
 | Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
 | Turkish / Türkçe | !set lang Türkçe | [Lucri](https://github.com/Lucri) | slightly incomplete
-
-
-| Status     | Description
-|------------|------------
-| complete   | Everything is translated
-| incomplete | Some bits are not translated because they got added after the translation was done. Feel free to translate those bits!
-| abandoned  | Someone started a translation, but never finished it...
-| WIP        | work in progress
 
 ------
 This page is maintained by Olle ([omkelderman](https://github.com/omkelderman)/[@omkelderman](https://twitter.com/omkelderman)/[oliebol](https://osu.ppy.sh/u/oliebol)). Go bug him if something is incorrect in here! Preferably in the [Gitter-chatroom](https://gitter.im/Tillerino/Tillerinobot) and mention me (@omkelderman).
