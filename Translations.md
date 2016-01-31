@@ -1,0 +1,40 @@
+Here is a list of the languages in which Tillerinobot has been translated.
+
+| Language          | Enable | Made by                                      | Status
+|-------------------|--------|----------------------------------------------|-----
+| English / Default | !set lang Default | Tillerino | Well, its the default, what do you think? :grinning:
+| Tsundere | !set lang Tsundere | [electrolytes](https://osu.ppy.sh/u/1211167) | slightly incomplete
+| Czech / Čeština | !set lang Čeština | [Polarni](https://github.com/Polarni) | slightly incomplete
+| Danish / Dansk | !set lang Dansk | [jerossen](https://github.com/jerossen)/[jeross](https://osu.ppy.sh/u/2744290) | slightly incomplete
+| Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) | slightly incomplete
+| Farsi | !set lang Farsi | [Aidstastisch](https://github.com/Aidstastisch) | slightly incomplete
+| French / Français | !set lang Français | Howaitorufu & [ThePooN](https://github.com/ThePooN)/[ThePooN](https://osu.ppy.sh/u/718454) | slightly incomplete
+| German / Deutsch | !set lang Deutsch | Tillerino | complete!
+| Greek / Ελληνικά | !set lang Ελληνικά | [nikosbks](https://github.com/nikosbks) | slightly incomplete
+| Hebrew / עברית | !set lang עברית | [shavitush](https://github.com/shavitush) | slightly incomplete
+| Hungarian / Magyar | !set lang Magyar | [BakaHarcos](https://osu.ppy.sh/u/BakaHarcos) | complete!
+| Italian / Italiano | !set lang Italiano | [marcostudios](https://github.com/marcostudios) & [Howl](https://osu.ppy.sh/u/2751672) | slightly incomplete
+| Japanese / 日本語 | !set lang 日本語 | [Soukyuen](https://github.com/Soukyuen)/[S o h](https://osu.ppy.sh/u/2234772) | slightly incomplete
+| Korean / 한국어 | !set lang 한국어 | [jamkevin](https://github.com/jamkevin)/[jamkevin](https://osu.ppy.sh/u/3593498) | slightly incomplete
+| Lithuanian / Lietuvių | !set lang Lietuvių | [peraz](https://github.com/peraz)/[Haganenno](https://osu.ppy.sh/u/4692344) | slightly incomplete
+| Malay | | [vio-let-li-nk](https://github.com/vio-let-li-nk) | abandoned  ([#36](../pull/36))
+| Polish / Polski | !set lang Polski | [Pawwit](https://osu.ppy.sh/u/1698537) | slightly incomplete
+| Portuguese / Português (BR) | !set lang Português_BR | [RagingAlien](https://github.com/RagingAlien) | slightly incomplete
+| Portuguese / Português (PT) | !set lang Português_PT | [ThatGuy986](https://github.com/ThatGuy986)/[ [HDHR] ](https://osu.ppy.sh/u/3547567) | slightly incomplete
+| Romanian / Romana | !set lang Romana | [Dddsasul](https://github.com/Dddsasul)/[Dddsasul](https://osu.ppy.sh/u/6579055) | slightly incomplete
+| Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) | slightly incomplete
+| Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) | slightly incomplete
+| Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
+| Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
+| Turkish / Türkçe | !set lang Türkçe | [Lucri](https://github.com/Lucri) | slightly incomplete
+
+
+| Status     | Description
+|------------|------------
+| complete   | Everything is translated
+| incomplete | Some bits are not translated because they got added after the translation was done. Feel free to translate those bits!
+| abandoned  | Someone started a translation, but never finished it...
+| WIP        | work in progress
+
+------
+This page is maintained by Olle ([omkelderman](https://github.com/omkelderman)/[@omkelderman](https://twitter.com/omkelderman)/[oliebol](https://osu.ppy.sh/u/oliebol)). Go bug him if something is incorrect in here! Preferably in the [Gitter-chatroom](https://gitter.im/Tillerino/Tillerinobot) and mention me (@omkelderman).
