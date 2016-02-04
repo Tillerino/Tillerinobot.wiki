@@ -9,6 +9,7 @@ Controls all text that Tillerinobot sends.
 
 * `Default` is the default English language.
 * `Tsundere` is an english tsundere module written by [electrolytes](https://osu.ppy.sh/u/1211167)
+* There are many more [translations](https://github.com/Tillerino/Tillerinobot/wiki/Translations)!
 
 ##Welcome
 
