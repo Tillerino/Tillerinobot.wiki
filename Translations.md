@@ -13,7 +13,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Tsundere | !set lang Tsundere | [electrolytes](https://osu.ppy.sh/u/1211167) | slightly incomplete
 | Czech / Čeština | !set lang Čeština | [Polarni](https://github.com/Polarni) | slightly incomplete
 | Danish / Dansk | !set lang Dansk | [jerossen](https://github.com/jerossen)/[jeross](https://osu.ppy.sh/u/2744290) | slightly incomplete
-| Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) | slightly incomplete
+| Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) & a bit [omkelderman](https://github.com/omkelderman) | complete!
 | Farsi | !set lang Farsi | [Aidstastisch](https://github.com/Aidstastisch) | slightly incomplete
 | French / Français | !set lang Français | Howaitorufu & [ThePooN](https://github.com/ThePooN)/[ThePooN](https://osu.ppy.sh/u/718454) | slightly incomplete
 | German / Deutsch | !set lang Deutsch | Tillerino | complete!
