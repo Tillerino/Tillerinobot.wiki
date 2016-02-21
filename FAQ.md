@@ -25,9 +25,6 @@ Usually, any inaccuracy should not be visible. There are a couple of things that
 #### What does "future you" mean?
 That is a byproduct of the statistical algorithm which produces the recommendations. The value is displayed to give you an idea of the accuracy you should be able to reach.
 
-#### Hold on. Isn't this what osu! Trainer does?
-osu! Trainer will display scores from players near your rank. Tillerinobot will give recommendations based on your top10 plays. This means that the recommendations will fit your play style. Apart from that you don't need any external software or api key to use Tillerinobot. It's right there in your client.
-
 #### What do you mean 'some mods'? Can you be a little more specific?
 The bot will probably be more specific in the future. For now, I trust that you can make the map hard enough through your own choice of mods. If you don't feel like it, skip it! You can use `!recommend [relax] nomod` to exclude mods.
 
