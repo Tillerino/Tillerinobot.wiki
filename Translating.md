@@ -4,6 +4,12 @@ You want to translate Tillerinobot? Awesome! Now, you might want to first take a
 
 Once you're 100% sure that your language isn't already (being) translated (or maybe even when you're not 100% sure, but that might result in your translation being ignored), you can start translating! There are two ways to translate, both assume that you already have an account on Github. What you should choose depends on your skills in IT, because the hard way requires you to do some command-line stuff. Regardless of what way you chose, it is appreciated if you tell Olle ([omkelderman](https://github.com/omkelderman)) in the [gitter chat](https://gitter.im/Tillerino/Tillerinobot) (mention @omkelderman) you're starting an translation.
 
+### Editing an existing translation?
+
+Awesome! Existing translations can sometimes miss certain messages because those messages where added after the translation was finished. If you update an existing one instead of creating a brand new one, both ways should do with a few notes (which probably are kinda obvious):
+* In the easy way in step 1 go to the file of the language you're updating and skip step 4 and 9 (also step 8 probably won't apply).
+* In the hard way pretty much the same: edit the existing file and skip the part about copying and renaming files.
+
 ## Easy way
 
 1. Go here: <https://github.com/Tillerino/Tillerinobot/edit/master/tillerinobot/src/main/java/tillerino/tillerinobot/lang/Default.java>
