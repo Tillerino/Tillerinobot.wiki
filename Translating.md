@@ -22,7 +22,7 @@ Awesome! Existing translations can sometimes miss certain messages because those
 8. Note that on the resulting pull request page Travis CI will complain and spit out errors. Don't worry about it. That is to be expected. The easy way is designed to make it easy for you to translate, not to make a perfect pull request. We'll handle it from here!
 9. The very last thing to do is to leave a comment on the pull request with the name of your language translated in your language!
 
-Now wait for any comments or feedback. If there are any problems, for example you forgot to translate something, or accidentally messed something up, you'll be told how to fix it. To update your "pending translation" do the following:
+Now wait for any comments or feedback. If there are any problems, for example you accidentally forgot to translate something, you'll be told how to fix it. To update your "pending translation" do the following:
 
 1. At the top of the page you'll find something that looks like this: ![omkelderman  wants to merge 1 commit into Tillerino:master from omkelderman:patch-1](http://omk.pics/1/T344l.png)
 2. Note how it ends in your github username and most likely `patch-1`. This is the name of the **branch** in which your translation lives at the moment. (You can forget this information once you're done with this guide :smile:)
@@ -73,3 +73,10 @@ git push origin patch-1
 ```
 
 this will do all the magic and once you go on your forked repo on github (and change the branch to patch-1 [here](http://a.pomf.se/gejoqc.png)), you will see the changes. What's next? There should be a few nice buttons. The one that interests us is ![this one](http://a.pomf.se/vamrca.png). Click it, and then on the top you should have something like [this](http://a.pomf.se/finddr.png) (pay attention to the patch-1 branch!). Click the big large button with "Create a pull request", type a title and a description, send the pull request and then you're done! Hoorray!
+
+In case there is an issue with the translation, for example you accidentally forgot to translate something, you'll be told on the resulting pull request page. To update your "pending translation" edit the file (remember the Notepad for windows users thing?) and when you're done with that type the following into your terminal (change, of course, `YOURLANGUAGE`):
+```sh
+git add .
+git commit -m "Update YOURLANGUAGE"
+git push origin patch-1
+```
