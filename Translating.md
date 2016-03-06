@@ -20,7 +20,18 @@ Awesome! Existing translations can sometimes miss certain messages because those
 6. You don't have to put a description, but if you want to, go ahead!
 7. Click that big button called "Propose file change". You're almost done!
 8. Note that on the resulting pull request page Travis CI will complain and spit out errors. Don't worry about it. That is to be expected. The easy way is designed to make it easy for you to translate, not to make a perfect pull request. We'll handle it from here!
-9. The very last thing to do is to leave a comment on the pull request with the name of your language translated in your language.
+9. The very last thing to do is to leave a comment on the pull request with the name of your language translated in your language!
+
+Now wait for any comments or feedback. If there are any problems, for example you forgot to translate something, or accidentally messed something up, you'll be told how to fix it. To update your "pending translation" do the following:
+
+1. At the top of the page you'll find something that looks like this: ![omkelderman  wants to merge 1 commit into Tillerino:master from omkelderman:patch-1](http://omk.pics/1/T344l.png)
+2. Note how it ends in your github username and most likely `patch-1`. This is the name of the **branch** in which your translation lives at the moment. (You can forget this information once you're done with this guide :smile:)
+3. Go to `https://github.com/YOUR-GITHUB-USERNAME/Tillerinobot/edit/BRANCH-NAME/tillerinobot/src/main/java/tillerino/tillerinobot/lang/FILENAME.java`. Where `BRANCH-NAME` is the name of the branch we figured out in step 2, so most likely `patch-1`, and `FILENAME.java` is whatever you have called the file in step 4 of the previous section. (`YOUR-GITHUB-USERNAME` should be obvious :stuck_out_tongue_winking_eye:)
+4. Make the appropriate changes.
+5. Make sure the checkbox "commit directly to ..." is checked: ![commit directly to...](http://omk.pics/1/iPqjr.png)
+6. Click the button "Commit changes".
+
+This should automatically add the new changes to the existing pull request.
 
 ## Hard way
 
