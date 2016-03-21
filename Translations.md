@@ -30,7 +30,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Portuguese / Português (BR) | !set lang Português_BR | [RagingAlien](https://github.com/RagingAlien) | slightly incomplete
 | Portuguese / Português (PT) | !set lang Português_PT | [ThatGuy986](https://github.com/ThatGuy986)/[ [HDHR] ](https://osu.ppy.sh/u/3547567) | slightly incomplete
 | Romanian / Romana | !set lang Romana | [Dddsasul](https://github.com/Dddsasul)/[Dddsasul](https://osu.ppy.sh/u/6579055) | slightly incomplete
-| Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) | slightly incomplete
+| Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) | slightly incomplete / WIP
 | Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) | slightly incomplete
 | Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
 | Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
