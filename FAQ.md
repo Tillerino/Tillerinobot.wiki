@@ -56,6 +56,8 @@ As a protection against flooding the osu! server with messages after congestion 
 
 The cause of these issues can be brief disruptions of a variety of services and should not be cause for concern, although lately they've been caused mostly by DDoS attacks. If it persists, check [@Tillerinobot](https://twitter.com/Tillerinobot) to see if there is an explanation for this. If there isn't, please [[contact]] human Tillerino.
 
+Also you might wanna check this option ![Block private messages from non-friends](http://omk.pics/1/DchK6.png) :wink:
+
 #### Is there some sort of query limit?
 Not at this time. Please note that while the recommendations are computed in parallel, the responses are _not_ sent in parallel. Responses are sent on a [FIFO](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) basis. As a measure against congestion, all input from a user is disregarded while a previous request from the same user is being answered.
 
