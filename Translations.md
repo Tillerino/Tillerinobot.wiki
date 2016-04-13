@@ -6,12 +6,13 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | incomplete | Some bits are not translated because they got added after the translation was done. Feel free to translate those bits!
 | abandoned  | Someone started a translation, but never finished it...
 | WIP        | work in progress
+| Merge-ready | a WIP which is basically done, but hasn't been merged into the master branch yet
 
 | Language          | Enable | Made by                                      | Status
 |-------------------|--------|----------------------------------------------|-----
 | English / Default | !set lang Default | Tillerino | Well, its the default, what do you think? :grinning:
 | Tsundere | !set lang Tsundere | [electrolytes](https://osu.ppy.sh/u/1211167) | slightly incomplete
-| Bulgarian / ? | | [Rinto-kun](https://github.com/Rinto-kun) | WIP
+| Bulgarian / български | !set lang български | [Rinto-kun](https://github.com/Rinto-kun)/[rint0](https://osu.ppy.sh/u/6330087) | complete!
 | Czech / Čeština | !set lang Čeština | [Polarni](https://github.com/Polarni) | slightly incomplete
 | Danish / Dansk | !set lang Dansk | [jerossen](https://github.com/jerossen)/[jeross](https://osu.ppy.sh/u/2744290) | slightly incomplete
 | Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) & a bit [omkelderman](https://github.com/omkelderman) | complete!
@@ -30,7 +31,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Portuguese / Português (BR) | !set lang Português_BR | [RagingAlien](https://github.com/RagingAlien) | slightly incomplete
 | Portuguese / Português (PT) | !set lang Português_PT | [ThatGuy986](https://github.com/ThatGuy986)/[ [HDHR] ](https://osu.ppy.sh/u/3547567) | slightly incomplete
 | Romanian / Romana | !set lang Romana | [Dddsasul](https://github.com/Dddsasul)/[Dddsasul](https://osu.ppy.sh/u/6579055) | slightly incomplete
-| Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) | slightly incomplete / WIP
+| Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) & [y0ti](https://github.com/y0ti)/[a1mighty](https://osu.ppy.sh/u/3850821) | slightly incomplete / Merge-ready ([#79](https://github.com/Tillerino/Tillerinobot/pull/79))
 | Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) | slightly incomplete
 | Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
 | Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
