@@ -1,8 +1,10 @@
 # Translating Tillerinobot
 
-You want to translate Tillerinobot? Awesome! Now, you might want to first take a look at [this page](https://github.com/Tillerino/Tillerinobot/wiki/Translations) to check that your language isn't already translated. Another way is to type `!set language somethingrandom` over at Tillerino to get a list of languages, but that might not show the most recent updates and won't show which languages are incomplete. Also, you probably want to double-check that your language isn't already (being) translated by asking on the [gitter chat](https://gitter.im/Tillerino/Tillerinobot). 
+You want to translate Tillerinobot? Awesome! Now, you might want to first take a look at [this page](https://github.com/Tillerino/Tillerinobot/wiki/Translations) to check that your language isn't already translated. Another way is to type `!set language somethingrandom` over at Tillerino to get a list of languages, but that might not show the most recent updates and won't show which languages are incomplete. Also, you probably want to double-check that your language isn't already (being) translated by asking on the `#translations` channel on the [Discord server](https://discord.gg/0ww19XGd9XsiJ4LI).
 
-Once you're 100% sure that your language isn't already (being) translated (or maybe even when you're not 100% sure, but that might result in your translation being ignored), you can start translating! There are two ways to translate, both assume that you already have an account on Github. What you should choose depends on your skills in IT, because the hard way requires you to do some command-line stuff. Regardless of what way you chose, it is appreciated if you tell Olle ([omkelderman](https://github.com/omkelderman)) in the [gitter chat](https://gitter.im/Tillerino/Tillerinobot) (mention @omkelderman) you're starting an translation.
+Once you're 100% sure that your language isn't already (being) translated (or maybe even when you're not 100% sure, but that might result in your translation being ignored), you can start translating! There are two ways to translate, both assume that you already have an account on Github. What you should choose depends on your skills in IT, because the hard way requires you to do some command-line stuff.
+
+Regardless of your chose, it is appreciated if you tell Olle ([omkelderman](https://github.com/omkelderman)) in the `#translations` channel on the [Discord server](https://discord.gg/0ww19XGd9XsiJ4LI) (mention @OMKelderman) you're working on a translation.
 
 ### Editing an existing translation?
 
