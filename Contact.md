@@ -1,6 +1,6 @@
 There are a couple of methods to contact human Tillerino. Going from most preferred to least preferred:
 
-- [Discord](https://discord.gg/0ww19XGd9XpQ3y9C) (preferred. no registration, real-time, other people can help)
+- [Discord](https://discord.gg/0ww19XGd9XsiJ4LI) (preferred. no registration, real-time, other people can help)
 - [gitter](https://gitter.im/Tillerino/Tillerinobot?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) (old)
 - [@Tillerinobot](https://twitter.com/Tillerinobot) (might take a while to answer)
 - [Tillerino](https://osu.ppy.sh/u/tillerino) (forum message, might take a while to answer)
