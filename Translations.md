@@ -38,4 +38,4 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Turkish / Türkçe | !set lang Türkçe | [Lucri](https://github.com/Lucri) | slightly incomplete
 
 ------
-This page is maintained by Olle ([omkelderman](https://github.com/omkelderman)/[@omkelderman](https://twitter.com/omkelderman)/[oliebol](https://osu.ppy.sh/u/oliebol)). Go bug him if something is incorrect in here! Preferably in the [Gitter-chatroom](https://gitter.im/Tillerino/Tillerinobot) and mention me (@omkelderman).
+This page is maintained by Olle ([omkelderman](https://github.com/omkelderman)/[@omkelderman](https://twitter.com/omkelderman)/[oliebol](https://osu.ppy.sh/u/oliebol)). Go bug him if something is incorrect in here! Preferably in the `#translations` channel on the [Discord server](https://discord.gg/0ww19XGd9XsiJ4LI) and mention me (@OMKelderman).
