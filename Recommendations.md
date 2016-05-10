@@ -34,6 +34,8 @@ Filters only work for donators. Multiple filters can be combined. Append them to
 * `LEN` filters beatmap length, e.g. `LEN<=90` only returns beatmaps shorter than 90 seconds
 * Exclude mods with `-MOD`: `-HD`, `-HR`, ...
 
+Pleb pp shower mode: `!r DT LEN<=60 AR<=9.7 AR>=9.5 OD<=9.5 -HR -HD`
+
 ## examples
 
 * `!r dt` will be the bread and butter command for most players above rank 25k. You'll get a DoubleTime recommendation, which might include other mods.
