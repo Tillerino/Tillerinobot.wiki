@@ -28,8 +28,10 @@ Gamma handles mods explicitly and even supports hints. At this moment, the recom
 
 Filters only work for donators. Multiple filters can be combined. Append them to your `!recommend` command. The following filters are available:
 
-* `AR` filters approach rate: `AR>=x`, `AR=x` or `AR<=x` are available.
-* `BPM` filters beats per minute: `BPM>=x`, `BPM=x` or `BPM<=x` are available.
+* `AR` filters approach rate: `AR>=x`, `AR=x` and `AR<=x` are available.
+* `OD` filters overall difficulty: `OD>=x`, `OD=x` and `OD<=x` are available.
+* `BPM` filters beats per minute: `BPM>=x`, `BPM=x` and `BPM<=x` are available.
+* `LEN` filters beatmap length, e.g. `LEN<=90` only returns beatmaps shorter than 90 seconds
 * Exclude mods with `-MOD`: `-HD`, `-HR`, ...
 
 ## examples
