@@ -30,6 +30,7 @@ Filters only work for donators. Multiple filters can be combined. Append them to
 
 * `AR` filters approach rate: `AR>=x`, `AR=x` or `AR<=x` are available.
 * `BPM` filters beats per minute: `BPM>=x`, `BPM=x` or `BPM<=x` are available.
+* Exclude mods with `-MOD`: `-HD`, `-HR`, ...
 
 ## examples
 
