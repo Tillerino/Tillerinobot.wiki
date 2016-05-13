@@ -18,6 +18,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) & a bit [omkelderman](https://github.com/omkelderman) | complete!
 | Farsi | !set lang Farsi | [Aidstastisch](https://github.com/Aidstastisch) | slightly incomplete
 | French / Français | !set lang Français | Howaitorufu & [ThePooN](https://github.com/ThePooN)/[ThePooN](https://osu.ppy.sh/u/718454) | slightly incomplete
+| Galician | | | WIP ([zarkinox](https://github.com/WIP ([zarkinox](https://github.com/zarkinox))))
 | German / Deutsch | !set lang Deutsch | Tillerino | complete!
 | Greek / Ελληνικά | !set lang Ελληνικά | [nikosbks](https://github.com/nikosbks) | slightly incomplete
 | Hebrew / עברית | !set lang עברית | [shavitush](https://github.com/shavitush) | slightly incomplete
@@ -32,7 +33,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Portuguese / Português (PT) | !set lang Português_PT | [ThatGuy986](https://github.com/ThatGuy986)/[ [HDHR] ](https://osu.ppy.sh/u/3547567) | slightly incomplete
 | Romanian / Romana | !set lang Romana | [Dddsasul](https://github.com/Dddsasul)/[Dddsasul](https://osu.ppy.sh/u/6579055) | slightly incomplete
 | Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) & [y0ti](https://github.com/y0ti)/[a1mighty](https://osu.ppy.sh/u/3850821) | slightly incomplete / Merge-ready ([#79](https://github.com/Tillerino/Tillerinobot/pull/79))
-| Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) | slightly incomplete
+| Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) | slightly incomplete / WIP ([zarkinox](https://github.com/zarkinox))
 | Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
 | Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
 | Turkish / Türkçe | !set lang Türkçe | [Lucri](https://github.com/Lucri) | slightly incomplete
