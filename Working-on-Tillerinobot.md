@@ -4,9 +4,7 @@ I put a video on [YouTube](https://www.youtube.com/watch?v=19fX7gjnbTE) that sho
 
 # Building Tillerinobot
 
-Get [osuApiConnector](https://github.com/Tillerino/osuApiConnector) as well. Both are pure maven projects.
-
-Both projects use lombok, so there might be additional steps required if you're using an IDE. See http://projectlombok.org/download.html for more info.
+Tillerinobot is a regular maven project. It uses lombok, so there might be additional steps required if you're using an IDE. See http://projectlombok.org/download.html for more info. In the video above, the installation is demonstrated for eclipse.
 
 # Running Tillerinobot
 
