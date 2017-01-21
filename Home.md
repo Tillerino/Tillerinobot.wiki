@@ -20,7 +20,9 @@ DOES NOT WORK ATM
 
 ## Donate
 
-**If you choose to donate, please remember to put your name into the box "your osu! name", so the donation can be linked to your account. It looks like you have to open the box first. The link for that is bold back while the page loads, so keep your eyes open!**
+**If you choose to donate, please remember to put your name into the box "your osu! name", so the donation can be linked to your account. It looks like you have to open the box first. The link to do that looks like this:**
+
+![](https://omk.pics/1/q0XhF.png)
 
 [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7V2LJTVPCMKWC)
 
