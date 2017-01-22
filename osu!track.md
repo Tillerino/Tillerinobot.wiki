@@ -5,7 +5,7 @@ If you don't know osu!track, it's a tool made by [Ameo](https://ameobea.me/) whi
 
 * `!update` updates your data in the osu!track database and shows what has changed since the last update. Unlike Ameo's bot, Tillerino only supports the standard gamemode.
 
-![](http://jmk.cloud/pics/osu_wiki_update_command.png) 
+![](https://omk.pics/5/TytR8) 
 * `!update <Playername>` updates another players data and shows their changes
 * `!u` can be used instead of `!update`
 
