@@ -1,5 +1,3 @@
-## osu!track
-
 Tillerino now supports some osu!track commands!
 If you don't know osu!track, it's a tool made by [Ameo](https://ameobea.me/) which is basically tracking statistics. It can also create detailed graphs and statistics showing how your stats changed over time. You can check these out [here](https://ameobea.me/osutrack/).
 
