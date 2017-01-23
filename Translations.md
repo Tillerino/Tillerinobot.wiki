@@ -20,17 +20,17 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) & a bit [omkelderman](https://github.com/omkelderman) | complete!
 | Farsi | !set lang Farsi | [Aidstastisch](https://github.com/Aidstastisch) | slightly incomplete
 | French / Français | !set lang Français | Howaitorufu & [ThePooN](https://github.com/ThePooN)/[ThePooN](https://osu.ppy.sh/u/718454) & [Pweenzor](https://github.com/Pweenzor) | slightly incomplete
-| Galician | | | WIP ([zarkinox](https://github.com/WIP ([zarkinox](https://github.com/zarkinox))))
 | German / Deutsch | !set lang Deutsch | Tillerino | complete!
 | Greek / Ελληνικά | !set lang Ελληνικά | [nikosbks](https://github.com/nikosbks) | slightly incomplete
 | Hebrew / עברית | !set lang עברית | [shavitush](https://github.com/shavitush) | slightly incomplete
 | Hungarian / Magyar | !set lang Magyar | [BakaHarcos](https://osu.ppy.sh/u/BakaHarcos) | complete!
 | Italian / Italiano | !set lang Italiano | [marcostudios](https://github.com/marcostudios) & [Howl](https://osu.ppy.sh/u/2751672) | slightly incomplete
-| Indonesian | !set lang Indonesian | [Rumberkren](https://github.com/Rumberkren)/[Rumberkren](https://osu.ppy.sh/u/3925053) | [WIP](https://github.com/Tillerino/Tillerinobot/pull/111)
+| Indonesian | !set lang Indonesian | [Rumberkren](https://github.com/Rumberkren)/[Rumberkren](https://osu.ppy.sh/u/3925053) | complete!
 | Japanese / 日本語 | !set lang 日本語 | [Soukyuen](https://github.com/Soukyuen)/[S o h](https://osu.ppy.sh/u/2234772) | slightly incomplete
 | Korean / 한국어 | !set lang 한국어 | [jamkevin](https://github.com/jamkevin)/[jamkevin](https://osu.ppy.sh/u/3593498) | slightly incomplete
 | Lithuanian / Lietuvių | !set lang Lietuvių | [peraz](https://github.com/peraz)/[Haganenno](https://osu.ppy.sh/u/4692344) | slightly incomplete
 | Malay | | [vio-let-li-nk](https://github.com/vio-let-li-nk) | abandoned  ([#36](https://github.com/Tillerino/Tillerinobot/pull/36))
+| Norwegian / Norsk | !set lang Norsk | [Diabloxx](https://git.blosu.net/Diabloxx) | complete!
 | Polish / Polski | !set lang Polski | [Pawwit](https://osu.ppy.sh/u/1698537) | slightly incomplete
 | Portuguese / Português (BR) | !set lang Português_BR | [RagingAlien](https://github.com/RagingAlien) | slightly incomplete
 | Portuguese / Português (PT) | !set lang Português_PT | [ThatGuy986](https://github.com/ThatGuy986)/[ [HDHR] ](https://osu.ppy.sh/u/3547567) | slightly incomplete
