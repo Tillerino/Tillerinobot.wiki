@@ -10,6 +10,9 @@ That might happen sometime, go to [[How to fix "confusing-name" error]] for a so
 #### My recommendations are too hard!
 Try `!recommend relax`. This will use an older version of the system, which has a broader difficulty spectrum.
 
+#### I just donated, now where are my freakin donator perks?!
+Donations are handled manually by human Tillerino! Please allow up to a couple of days for the perks to be enabled on your account. Sorry for the inconvenience, we still love you :heart:! Feel free to [[contact]] human Tillerino if it takes any longer.
+
 #### I got a recommendation with 300 bpm / AR9 DT / CS 5 / some other meta data that I categorically can not play
 The recommendations are based on statistics of who-played-what and disregard almost all meta data. This makes most recommendations pretty good right off the bat, but shitty recommendations, no matter how unlikely they are, will always turn up. I invite you to complain about the recommendation by using `!complain [some reason]`. This is also the basis for a personal complaint, because it logs additional data, which I need to understand how the recommendation came about.
 
