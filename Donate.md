@@ -31,3 +31,5 @@ To really rub it in, you can use the command `!now` to check out your last play.
 ![](https://omk.pics/1/q0XhF.png)
 
 [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7V2LJTVPCMKWC)
+
+_Also, please note that [[donations are handled manually|FAQ#i-just-donated-now-where-are-my-freakin-donator-perks]], so it might take some time for the perks to apply._
