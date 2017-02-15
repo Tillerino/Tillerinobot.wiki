@@ -25,3 +25,5 @@ It accepts the following commands:
 [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7V2LJTVPCMKWC)
 
 For more info check out the [[Donate]] page!
+
+_Also, please note that [[donations are handled manually|FAQ#i-just-donated-now-where-are-my-freakin-donator-perks]], so it might take some time for the perks to apply._
