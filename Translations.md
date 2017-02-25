@@ -39,6 +39,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) & [zarkinox](https://github.com/zarkinox)| complete!
 | Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
 | Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
+| Simple Chinese / 简体中文 | !set lang 简体中文 | [Deardrops](https://github.com/Deardrops) | complete! 
 | Turkish / Türkçe | !set lang Türkçe | [Lucri](https://github.com/Lucri) | slightly incomplete
 
 ------
