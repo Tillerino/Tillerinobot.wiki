@@ -6,25 +6,25 @@ Although you are giving money to Tillerino (the person), he does not currently s
 
 The above is not intended to convince you that the money is spent well, but to prevent donations for the wrong reason. Please don't donate as if you were supporting Tillerino (the person), but donate like you are supporting the project.
 
-##Perks
+## Perks
 
 There are some perks for donators.
 
-###Greeting
+### Greeting
 
 As soon as you come online, you are greeted by the bot. This will cause a warm sensation in your stomach and also you don't have to open a chat window to the bot. The greeting depends on how long you've been away. You can switch it off with `!set welcome off`
 
-###Filters
+### Filters
 
 You can filter recommendations by AR and BPM (see [[Recommendations]]).
 
 More perks are being worked on (also see [this thread on /r/osugame](http://www.reddit.com/r/osugame/comments/2ekbtn/tillerinobot_moved_to_dedicated_server_accepting/)). A couple of tiny perks won't be documented.
 
-###Last play
+### Last play
 
 To really rub it in, you can use the command `!now` to check out your last play. It's basically a shortcut for `/np`, `!with [mods]`, `!acc [acc]`. ![!now command](http://i.imgur.com/FYbTbsU.png)
 
-##Donate
+## Donate
 
 **If you choose to donate, please remember to put your name into the box "your osu! name", so the donation can be linked to your account. It looks like you have to open the box first. The link to do that looks like this:**
 
