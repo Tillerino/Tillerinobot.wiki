@@ -41,7 +41,7 @@ You need to install [git](http://git-scm.com/). On windows, if you have [Chocola
 
 Now that you have git installed, fork the repository. On <https://github.com/Tillerino/Tillerinobot>, there should be a nice link on the top other than the "Watch" and "Star" ones, which says "Fork". Click it, and Github will do some magic and fork that repository for you. Now, on the page you are redirected to, you will see a nice form with a link, like this one:
 
-![HTTPS clone URL](http://a.pomf.se/pncrtm.png)
+![HTTPS clone URL](https://omk.pics/1/oGdDO.png)
 
 Click on the button which says "Copy to clipboard" when you hover it. Go to your Terminal/cmd/Powershell/whatever you use. Go to the folder which you wish to clone the repository (on almost everything it is `cd /path/to/folder/`) and then type `git clone [that link]`. On a Terminal, you should be able to paste stuff by:
 
@@ -74,7 +74,7 @@ git commit -m "Translate YOURLANGUAGE"
 git push origin patch-1
 ```
 
-this will do all the magic and once you go on your forked repo on github (and change the branch to patch-1 [here](http://a.pomf.se/gejoqc.png)), you will see the changes. What's next? There should be a few nice buttons. The one that interests us is ![this one](http://a.pomf.se/vamrca.png). Click it, and then on the top you should have something like [this](http://a.pomf.se/finddr.png) (pay attention to the patch-1 branch!). Click the big large button with "Create a pull request", type a title and a description, send the pull request and then you're done! Hoorray!
+this will do all the magic and once you go on your forked repo on github (and change the branch to patch-1 [here](https://omk.pics/1/svKvp)), you will see the changes. What's next? There should be a few nice buttons. The one that interests us is ![this one](https://omk.pics/1/S8ECJ.png). Click it, and then on the top you should have something like [this](https://omk.pics/1/z6bj4) (pay attention to the patch-1 branch!). Click the big large button with "Create a pull request", type a title and a description, send the pull request and then you're done! Hoorray!
 
 In case there is an issue with the translation, for example you accidentally forgot to translate something, you'll be told on the resulting pull request page. To update your "pending translation" edit the file (remember the Notepad for windows users thing?) and when you're done with that type the following into your terminal (change, of course, `YOURLANGUAGE`):
 ```sh
