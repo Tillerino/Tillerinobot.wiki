@@ -3,7 +3,7 @@ There are only a few settings at the moment, but here's the general principle:
 * `!view [option]` shows the current setting of the [option] property.
 * `!set [option] [value]` changes the option [property] to the [value] setting.
 
-##Language
+## Language
 
 Controls all text that Tillerinobot sends.
 
@@ -11,11 +11,11 @@ Controls all text that Tillerinobot sends.
 * `Tsundere` is an english tsundere module written by [electrolytes](https://osu.ppy.sh/u/1211167)
 * There are many more [[translations]]!
 
-##Welcome
+## Welcome
 
 Controls the welcome message which donators receive. It can be set to `on` or `off`.
 
-##Examples
+## Examples
 
 * `!set Language Tsundere` switches to tsundere text.
 * `!set Welcome off` switches off the welcome message (donators only).
