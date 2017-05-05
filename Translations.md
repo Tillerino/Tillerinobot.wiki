@@ -15,7 +15,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Tsundere | !set lang Tsundere | [electrolytes](https://osu.ppy.sh/u/1211167) | slightly incomplete
 | TsundereGerman | !set lang TsundereGerman | [MrMorkat](https://osu.ppy.sh/u/3135278)/[MrMorkat](https://github.com/MrMorkat) | slightly incomplete
 | Bulgarian / български | !set lang български | [Rinto-kun](https://github.com/Rinto-kun)/[rint0](https://osu.ppy.sh/u/6330087) | complete!
-| Czech / Čeština | !set lang Čeština | [Polarni](https://github.com/Polarni) | slightly incomplete
+| Czech / Čeština | !set lang Čeština | [Polarni](https://github.com/Polarni) | complete!
 | Danish / Dansk | !set lang Dansk | [jerossen](https://github.com/jerossen)/[jeross](https://osu.ppy.sh/u/2744290) | slightly incomplete
 | Dutch / Nederlands | !set lang Nederlands | [PudiPudi](https://osu.ppy.sh/u/2245807) & [notadecent](https://github.com/notadecent) & a bit [omkelderman](https://github.com/omkelderman) | complete!
 | Farsi | !set lang Farsi | [Aidstastisch](https://github.com/Aidstastisch) | slightly incomplete
