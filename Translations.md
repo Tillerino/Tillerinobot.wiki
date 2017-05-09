@@ -32,7 +32,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Malay | | [vio-let-li-nk](https://github.com/vio-let-li-nk) | abandoned  ([#36](https://github.com/Tillerino/Tillerinobot/pull/36))
 | Norwegian / Norsk | !set lang Norsk | [Diabloxx](https://git.blosu.net/Diabloxx) | complete!
 | Polish / Polski | !set lang Polski | [Pawwit](https://osu.ppy.sh/u/1698537) | slightly incomplete
-| Portuguese / Português (BR) | !set lang Português_BR | [RagingAlien](https://github.com/RagingAlien) & a bit [Dg_ThePlayer](https://osu.ppy.sh/u/7598129)| complete!
+| Portuguese / Português (BR) | !set lang Português_BR | [RagingAlien](https://github.com/RagingAlien) & a bit [Dg](https://osu.ppy.sh/u/7598129)| complete!
 | Portuguese / Português (PT) | !set lang Português_PT | [ThatGuy986](https://github.com/ThatGuy986)/[ [HDHR] ](https://osu.ppy.sh/u/3547567) | slightly incomplete
 | Romanian / Romana | !set lang Romana | [Dddsasul](https://github.com/Dddsasul)/[Dddsasul](https://osu.ppy.sh/u/6579055) | slightly incomplete
 | Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) & [y0ti](https://github.com/y0ti)/[a1mighty](https://osu.ppy.sh/u/3850821) | slightly incomplete / Merge-conflict ([#79](https://github.com/Tillerino/Tillerinobot/pull/79))
