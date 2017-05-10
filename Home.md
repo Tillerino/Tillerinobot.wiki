@@ -26,4 +26,4 @@ It accepts the following commands:
 
 For more info check out the [[Donate]] page!
 
-_Also, please note that [[donations are handled manually|FAQ#i-just-donated-now-where-are-my-freakin-donator-perks]], so it might take some time for the perks to apply._
+_Also, please note that [[donations are handled manually|FAQ#i-just-donated-now-where-are-my-freakin-donator-perks]], so it might take up to 3 days for the perks to apply._
