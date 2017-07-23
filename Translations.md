@@ -28,7 +28,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Indonesian | !set lang Indonesian | [Rumberkren](https://github.com/Rumberkren)/[Rumberkren](https://osu.ppy.sh/u/3925053) [Error-](https://osu.ppy.sh/u/Error-)| complete!
 | Japanese / 日本語 | !set lang 日本語 | [Soukyuen](https://github.com/Soukyuen)/[S o h](https://osu.ppy.sh/u/2234772) | slightly incomplete
 | Korean / 한국어 | !set lang 한국어 | [jamkevin](https://github.com/jamkevin)/[jamkevin](https://osu.ppy.sh/u/3593498) | slightly incomplete
-| Lithuanian / Lietuvių | !set lang Lietuvių | [peraz](https://github.com/peraz)/[Haganenno](https://osu.ppy.sh/u/4692344) | slightly incomplete
+| Lithuanian / Lietuvių | !set lang Lietuvių | [peraz](https://github.com/peraz)/[Haganenno](https://osu.ppy.sh/u/4692344) | complete!
 | Malay | | [vio-let-li-nk](https://github.com/vio-let-li-nk) | abandoned  ([#36](https://github.com/Tillerino/Tillerinobot/pull/36))
 | Norwegian / Norsk | !set lang Norsk | [Diabloxx](https://git.blosu.net/Diabloxx) | complete!
 | Polish / Polski | !set lang Polski | [Pawwit](https://osu.ppy.sh/u/1698537) | slightly incomplete
