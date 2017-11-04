@@ -15,15 +15,10 @@ It accepts the following commands:
 * There are a few [[Settings]] commands.
 * `!u`: gives you detailed information about your last plays and the pp you gained from them. Data provided by [Ameo](http://ameobea.me/osutrack/). For more information, see [[osu!track]].
  
+## Patreon
 
-## Donate
+If you want to support the project, consider becoming a patron:
 
-**If you choose to donate, please remember to put your name into the box "your osu! name", so the donation can be linked to your account. It looks like you have to open the box first. The link to do that looks like this:**
-
-![](https://omk.pics/1/q0XhF.png)
-
-[![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7V2LJTVPCMKWC)
+[![Become a patron](https://i.imgur.com/IvMFq4Q.png)](https://www.patreon.com/tillerinobot)
 
 For more info check out the [[Donate]] page!
-
-_Also, please note that [[donations are handled manually|FAQ#i-just-donated-now-where-are-my-freakin-donator-perks]], so it might take up to 3 days for the perks to apply._
