@@ -2,7 +2,7 @@
 
 You can support the project by becoming a patron:
 
-[![Become a patron](https://i.imgur.com/IvMFq4Q.png)](https://www.patreon.com/bePatron?u=6641519)
+[![Become a patron](https://i.imgur.com/IvMFq4Q.png)](https://www.patreon.com/tillerinobot)
 
 As a patron, you get some extra perks when using Tillerinobot.
 
