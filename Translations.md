@@ -38,7 +38,7 @@ Here is a list of the languages in which Tillerinobot has been translated.
 | Russian / Русский | !set lang Русский | [firedigger](https://github.com/firedigger)/[firedigger](https://osu.ppy.sh/u/5292815) & [y0ti](https://github.com/y0ti)/[a1mighty](https://osu.ppy.sh/u/3850821) | slightly incomplete / Merge-conflict ([#79](https://github.com/Tillerino/Tillerinobot/pull/79))
 | Slovenian / Slovenščina | !set lang Slovenščina | [craftbyte](https://github.com/craftbyte)/[CraftByte](https://osu.ppy.sh/u/5748957) | complete!
 | Spanish / Español | !set lang Español | [sibchil](https://github.com/sibchil]) & [zarkinox](https://github.com/zarkinox)| complete!
-| Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) | slightly incomplete
+| Swedish / Svenska | !set lang Svenska | [SnickarN-](https://github.com/SnickarN-)/[SnickarN](https://osu.ppy.sh/u/3258429) & [Padnezz](https://github.com/Padnezz)/[Padnezz](https://osu.ppy.sh/u/8116579) | complete!
 | Traditional Chinese / 繁體中文 | !set lang 繁體中文 | [tomokarin](https://github.com/tomokarin)/[Tomoka Rin](https://osu.ppy.sh/u/125308) | complete!
 | Simple Chinese / 简体中文 | !set lang 简体中文 | [Deardrops](https://github.com/Deardrops) | complete! 
 | Turkish / Türkçe | !set lang Türkçe | [Lucri](https://github.com/Lucri) | slightly incomplete
