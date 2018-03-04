@@ -9,8 +9,6 @@ There are three generations of recommendation engines: alpha, beta and gamma.
 * `!recommend gamma` uses the gamma engine.
 * all engines support a `nomod` flag to get recommendations without mods.
 
-* `!recommend` uses the beta engine if you are below (worse than) rank 100k and uses the gamma engine if you are above (better than) rank 100k.
-
 * `!r` can be used instead of `!recommend`.
 
 ## alpha and beta
