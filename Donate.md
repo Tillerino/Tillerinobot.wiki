@@ -16,7 +16,7 @@ As soon as you come online, you are greeted by the bot. This will cause a warm s
 
 ### Filters
 
-You can filter recommendations by AR and BPM (see [[Recommendations]]). This also works in ppaddict.
+You can filter recommendations by properties like AR and BPM (see [[Filters|Recommendations#filters]]). This also works in ppaddict.
 
 ### Last play
 
