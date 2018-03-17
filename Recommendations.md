@@ -29,7 +29,7 @@ Filters only work for patrons. Multiple filters can be combined. Append them to 
 * `AR` filters approach rate: `AR>=x`, `AR=x` and `AR<=x` are available.
 * `OD` filters overall difficulty: `OD>=x`, `OD=x` and `OD<=x` are available.
 * `CS` filters circle size: `CS>=x`, `CS=x` and `CS<=x` are available.
-* `STAR` filters star difficulty: `STAR>=x`, `STAR=x` and `STAR<=x` are available.
+* `STAR` filters star difficulty: `STAR>=x`, `STAR=x` and `STAR<=x` are available. This doesn't work with mods yet.
 * `BPM` filters beats per minute: `BPM>=x`, `BPM=x` and `BPM<=x` are available.
 * `LEN` filters beatmap length, e.g. `LEN<=90` only returns beatmaps shorter than 90 seconds
 * Exclude mods with `-MOD`: `-HD`, `-HR`, ...
