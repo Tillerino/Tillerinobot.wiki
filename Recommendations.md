@@ -24,7 +24,7 @@ Gamma handles mods explicitly and even supports hints. At this moment, the recom
 
 ## filters
 
-Filters only work for donators. Multiple filters can be combined. Append them to your `!recommend` command. The following filters are available:
+Filters only work for patrons. Multiple filters can be combined. Append them to your `!recommend` command. The following filters are available:
 
 * `AR` filters approach rate: `AR>=x`, `AR=x` and `AR<=x` are available.
 * `OD` filters overall difficulty: `OD>=x`, `OD=x` and `OD<=x` are available.
