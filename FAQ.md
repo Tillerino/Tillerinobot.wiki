@@ -34,6 +34,8 @@ The bot will probably be more specific in the future. For now, I trust that you 
 #### Mutual me pls?
 Although I'd be happy to help make your friend list pretty and pink, I do need to keep my friend list usable, so I'll have to decline. Sorry.
 
+Irresponsible [Patrons](https://www.patreon.com/tillerinobot) do get a mutual :)
+
 #### Can I specify AR or BPM?
 In general, no. If you are looking for maps whose meta data satisfy specific bounds, [ppaddict](http://ppaddict.tillerino.org) should be all you need. As a thank you for donators, there are filter perks, see [[Recommendations]].
 
