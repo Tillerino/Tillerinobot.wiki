@@ -42,4 +42,4 @@ Pleb pp shower mode: `!r DT LEN<=60 AR<=9.7 AR>=9.5 OD<=9.5 -HR -HD`
 
 * `!r relax nomod` gets an alpha-style recommendation without mods.
 
-* `!recommend dt AR<=10 BPM<=220 BPM>=180` requests a double time recommendation with an approach rate of at most 10 and beats per minute between 180 and 220 (donators only).
+* `!recommend dt AR<=10 BPM<=220 BPM>=180` requests a double time recommendation with an approach rate of at most 10 and beats per minute between 180 and 220 (patrons only).
