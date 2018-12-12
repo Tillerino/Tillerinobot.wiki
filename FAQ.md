@@ -37,7 +37,7 @@ Although I'd be happy to help make your friend list pretty and pink, I do need t
 Irresponsible [Patrons](https://www.patreon.com/tillerinobot) do get a mutual :)
 
 #### Can I specify AR or BPM?
-In general, no. If you are looking for maps whose meta data satisfy specific bounds, [ppaddict](http://ppaddict.tillerino.org) should be all you need. As a thank you for donators, there are filter perks, see [[Recommendations]].
+In general, no. If you are looking for maps whose meta data satisfy specific bounds, [ppaddict](http://ppaddict.tillerino.org) should be all you need. As a thank you for patrons, there are filter perks, see [[Recommendations]].
 
 #### Are the recommendations for everybody?
 The recommendations are based on statistics, so top players and players who play with "exotic" mods should not expect anything good. It is hard to say exactly when the recommendations will become meaningless, but there has been good feedback from players as high as top 1k. I'm working on improving those types of recommendations.
