@@ -2,7 +2,7 @@ So you've been getting a message from tillerinobot along the lines of `Your name
 
 # Why does this happen?
 
-This can happen because the name the bot receives your username using the bancho-IRC-gateway and in the irc-protocol spaces are not allowed in usernames. So when your name contains a space it gets replaced by an underscore. But underscores are also allowed in osu! usernames, so basically the bot has no way of knowing if an underscore in a username is actually an underscore or a space. This means that sometimes the api-call to fetch user-information fails since it doesn't match you're actual username.
+This can happen because the name the bot receives your username using the bancho-IRC-gateway and in the irc-protocol spaces are not allowed in usernames. So when your name contains a space it gets replaced by an underscore. But underscores are also allowed in osu! usernames, so basically the bot has no way of knowing if an underscore in a username is actually an underscore or a space. This means that sometimes the api-call to fetch user-information fails since it doesn't match your actual username.
 
 # How to fix this
 
