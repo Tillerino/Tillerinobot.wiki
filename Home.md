@@ -14,11 +14,3 @@ It accepts the following commands:
 * `!acc [accuracy]`: repeats the last song info with with given accuracy. You can also specify max combo and misses. Example: `!acc 93.5`, `!acc 97.5 821x 1m` ![Querying pp for specific accuracy](http://i.imgur.com/FxjrioR.png)
 * There are a few [[Settings]] commands.
 * `!u`: gives you detailed information about your last plays and the pp you gained from them. Data provided by [Ameo](http://ameobea.me/osutrack/). For more information, see [[osu!track]].
- 
-## Patreon
-
-If you want to support the project, consider becoming a patron:
-
-[![Become a patron](https://i.imgur.com/IvMFq4Q.png)](https://www.patreon.com/tillerinobot)
-
-For more info check out the [[Donate]] page!
