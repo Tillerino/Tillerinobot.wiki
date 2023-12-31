@@ -15,6 +15,13 @@ Controls all text that Tillerinobot sends.
 
 Controls the welcome message which donators receive. It can be set to `on` or `off`.
 
+## Default
+
+Controls the default recommendations settings.
+These are the settings which are applied if no settings are given after the `!r` command.
+Put whatever you would after the `!r` command, e.g. `!set default dt`.
+This will cause every subsequent, plain `!r` command to behave like `!r dt`.
+
 ## Examples
 
 * `!set Language Tsundere` switches to tsundere text.
