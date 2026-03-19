@@ -5,7 +5,7 @@ Usually, a player's top scores are all full combos with good accuracy and simila
 Oh the other case where this happens is of course if you are a top player. In that case you'll have deal with the fact that Tillerinobot is [_for the people_](https://twitter.com/Tillerinobot/status/571770297789100032).
 
 #### The bot tells me my username is confusing, halp?
-That might happen sometime, go to [[How to fix "confusing-name" error]] for a solution!
+That might happen sometime, go to [[How to fix confusing name error]] for a solution!
 
 #### My recommendations are too hard!
 Try `!recommend relax`. This will use an older version of the system, which has a broader difficulty spectrum.

@@ -16,4 +16,4 @@ so in my case it would be
 ```
 You should receive a response like this: ![](https://omk.pics/1/eO1I7.png)
 
-**That's it!** If you got that response everything should be working for you. If not please [[tell so|contact]]!
+**That's it!** If you got that response everything should be working for you. If not please [[let us know|contact]]!
